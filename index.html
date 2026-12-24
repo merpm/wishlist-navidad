@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mi wishlist navideña 2026">
+    <title>Mi Wishlist Navideña 🎄</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: #fff7ef;
+            color: #234535;
+        }
+
+        header {
+            background: #173f2e;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #173f2e, #327454);
+            color: white;
+            text-align: center;
+            padding: 45px 20px;
+            border-radius: 0 0 35px 35px;
+        }
+
+        .hero h1 {
+            font-family: Georgia, serif;
+            font-size: clamp(38px, 7vw, 65px);
+            margin: 10px 0;
+        }
+
+        .hero p {
+            color: #fff0d4;
+            line-height: 1.6;
+        }
+
+        .hero video {
+            width: 100%;
+            max-width: 550px;
+            border-radius: 20px;
+            border: 4px solid #fff1d0;
+            margin-top: 20px;
+        }
+
+        .container {
+            max-width: 1050px;
+            margin: auto;
+            padding: 30px 20px;
+        }
+
+        h2 {
+            text-align: center;
+            font-family: Georgia, serif;
+            font-size: 30px;
+        }
+
+        .regalos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
+            gap: 20px;
+            margin-top: 25px;
+        }
+
+        .tarjeta {
+            background: white;
+            border: 1px solid #ead9c6;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 5px 18px #0000000d;
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.25s;
+        }
+
+        .tarjeta:hover {
+            transform: translateY(-5px);
+        }
+
+        .icono {
+            background: #f9dde3;
+            height: 120px;
+            display: grid;
+            place-items: center;
+            font-size: 52px;
+        }
+
+        .tarjeta:nth-child(even) .icono {
+            background: #e3efe4;
+        }
+
+        .contenido {
+            padding: 20px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .tienda {
+            color: #a42d40;
+            font-size: 13px;
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+
+        .contenido h3 {
+            font-size: 19px;
+            margin: 10px 0;
+        }
+
+        .contenido p {
+            color: #666;
+            font-size: 15px;
+            line-height: 1.5;
+            margin-bottom: 20px;
+        }
+
+        .boton {
+            display: block;
+            margin-top: auto;
+            background: #b5233c;
+            color: white;
+            text-align: center;
+            padding: 13px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .boton:hover {
+            background: #88172a;
+        }
+
+        .gatitos {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin-top: 25px;
+        }
+
+        .gatito {
+            background: white;
+            padding: 10px;
+            border-radius: 17px;
+            text-align: center;
+            box-shadow: 0 4px 15px #00000010;
+        }
+
+        .gatito img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        .gatito h3 {
+            margin: 10px 0;
+        }
+
+        footer {
+            background: #173f2e;
+            color: #fff0d4;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 30px;
+        }
+
+        .nieve {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            overflow: hidden;
+            z-index: 5;
+        }
+
+        .copo {
+            position: absolute;
+            top: -30px;
+            color: white;
+            text-shadow: 0 0 5px #999;
+            animation: nevar linear infinite;
+        }
+
+        @keyframes nevar {
+            to {
+                transform: translateY(110vh) rotate(360deg);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .gatitos {
+                gap: 8px;
+            }
+
+            .gatito img {
+                height: 145px;
+            }
+
+            .gatito h3 {
+                font-size: 13px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .nieve {
+                display: none;
+            }
+
+            .tarjeta {
+                transition: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        🎄 Navidad 2026 · Mi Wishlist
+    </header>
+
+    <section class="hero">
+
+        <p>✨ Una Navidad llena de amor y patitas ✨</p>
+
+        <h1>Mi Wishlist Navideña</h1>
+
+        <p>
+            Algunas cositas que me harían muy feliz
+            esta Navidad, aunque mi mejor regalo
+            siempre será compartirla contigo. ❤️
+        </p>
+
+        <video autoplay muted loop playsinline controls
+               poster="cats/trio.jpg">
+            <source src="cats/navidad-con-mis-michis.mp4"
+                    type="video/mp4">
+        </video>
+
+    </section>
+
+    <main class="container">
+
+        <h2>🎁 Mis regalitos</h2>
+
+        <div class="regalos">
+
+            <article class="tarjeta">
+                <div class="icono">💻</div>
+                <div class="contenido">
+                    <span class="tienda">Falabella</span>
+                    <h3>Monitor Teros TE-2415S</h3>
+                    <p>24 pulgadas, Full HD, IPS y 120 Hz.</p>
+                    <a class="boton"
+                       href="https://www.falabella.com.pe/falabella-pe/product/146308942/Monitor-Teros24-TE-2415S-23.8-IPS-120HZ-1MS-HDMI-PARLANTE-FUL-HD/146308943"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Ver regalo
+                    </a>
+                </div>
+            </article>
+
+            <article class="tarjeta">
+                <div class="icono">💄</div>
+                <div class="contenido">
+                    <span class="tienda">Falabella</span>
+                    <h3>Set de maquillaje Lancôme</h3>
+                    <p>Máscara de pestañas, delineador y desmaquillante.</p>
+                    <a class="boton"
+                       href="https://www.falabella.com.pe/falabella-pe/product/80011354/est-hyp-dr-khol-30mlbf-set"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Ver regalo
+                    </a>
+                </div>
+            </article>
+
+            <article class="tarjeta">
+                <div class="icono">💋</div>
+                <div class="contenido">
+                    <span class="tienda">Aruma</span>
+                    <h3>Set de labiales Maybelline</h3>
+                    <p>Superstay Vinyl Ink: Cheeky, Coy y Peachy.</p>
+                    <a class="boton"
+                       href="https://www.aruma.pe/set-labial-maybelline-superstay-vinyl-ink-cheeky---ss-vinyl-ink-coy---ss-vinyl-ink-peachy/p"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Ver regalo
+                    </a>
+                </div>
+            </article>
+
+            <article class="tarjeta">
+                <div class="icono">🌸</div>
+                <div class="contenido">
+                    <span class="tienda">Falabella</span>
+                    <h3>Perfume Lancôme La Vie Est Belle</h3>
+                    <p>Eau de Parfum de 30 ml.</p>
+                    <a class="boton"
+                       href="https://www.falabella.com.pe/falabella-pe/product/18883027/la-vie-est-belle-eau-de-parfum-30-ml/18883027"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Ver regalo
+                    </a>
+                </div>
+            </article>
+
+            <article class="tarjeta">
+                <div class="icono">🪑</div>
+                <div class="contenido">
+                    <span class="tienda">Falabella</span>
+                    <h3>Silla acolchada</h3>
+                    <p>Para mis clientas de Mermel Nails.</p>
+                    <a class="boton"
+                       href="https://www.falabella.com.pe/falabella-pe/product/155679271/silla-de-comedor-tapizado-con-respaldo-alto/155679272"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Ver regalo
+                    </a>
+                </div>
+            </article>
+
+            <article class="tarjeta">
+                <div class="icono">💅</div>
+                <div class="contenido">
+                    <span class="tienda">Falabella</span>
+                    <h3>Lámpara LED de media luna</h3>
+                    <p>Para realizar mis trabajos de manicure.</p>
+                    <a class="boton"
+                       href="https://www.falabella.com.pe/falabella-pe/product/152639668/lampara-led-media-luna-maquillaje-estetica-pro-soporte-celular-control-remoto/152639669"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Ver regalo
+                    </a>
+                </div>
+            </article>
+
+            <article class="tarjeta">
+                <div class="icono">⌨️</div>
+                <div class="contenido">
+                    <span class="tienda">Falabella</span>
+                    <h3>Teclado y mouse Logitech MK270</h3>
+                    <p>Combo inalámbrico para mis estudios.</p>
+                    <a class="boton"
+                       href="https://www.falabella.com.pe/falabella-pe/product/133290622/Combo-Teclado-Logitech-%2B-Mouse-Mk270-Wireless-Usb-Negro/133290623"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Ver regalo
+                    </a>
+                </div>
+            </article>
+
+            <article class="tarjeta">
+                <div class="icono">📱</div>
+                <div class="contenido">
+                    <span class="tienda">Falabella</span>
+                    <h3>Tablet Lenovo Idea Tab</h3>
+                    <p>8 GB de RAM y 128 GB de almacenamiento. Mi deseo de mayor presupuesto.</p>
+                    <a class="boton"
+                       href="https://www.falabella.com.pe/falabella-pe/product/883668667/Lenovo-Idea-Tab-Mediatek-Dimensity-6300-8gb-Ram-128gb-11-2.5k-90hz/883668667"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Ver regalo
+                    </a>
+                </div>
+            </article>
+
+        </div>
+
+        <h2>🐾 Mis pequeños duendes</h2>
+
+        <div class="gatitos">
+
+            <div class="gatito">
+                <img src="cats/darla-navidad.jpg" alt="Darla">
+                <h3>Darla 🤍</h3>
+            </div>
+
+            <div class="gatito">
+                <img src="cats/batman-navidad.jpg" alt="Batman">
+                <h3>Batman 🖤</h3>
+            </div>
+
+            <div class="gatito">
+                <img src="cats/monchito-navidad.jpg" alt="Monchito">
+                <h3>Monchito 🤎</h3>
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer>
+        🎄 Con mucho amor y muchas patitas. 🐾
+        <p>¡Feliz Navidad, amor mío! ❤️</p>
+    </footer>
+
+    <div class="nieve" aria-hidden="true" id="nieve"></div>
+
+    <script>
+        const nieve = document.getElementById("nieve");
+
+        for (let i = 0; i < 30; i++) {
+            const copo = document.createElement("span");
+            copo.className = "copo";
+            copo.textContent = "❄";
+            copo.style.left = Math.random() * 100 + "%";
+            copo.style.fontSize = 8 + Math.random() * 15 + "px";
+            copo.style.animationDuration = 6 + Math.random() * 10 + "s";
+            copo.style.animationDelay = -Math.random() * 10 + "s";
+            nieve.appendChild(copo);
+        }
+    </script>
+
+</body>
+</html>
